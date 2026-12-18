@@ -10,7 +10,7 @@ function App() {
   return (
     <div>
       <button id="click" onClick={handleShow}>Click</button><br/>
-  {show ? <paragraph id="para">Hello, I've learnt to use the full-stack evaluation tool. This makes me so happy.</paragraph>:null}
+  {show ? <p id="para">Hello, I've learnt to use the full-stack evaluation tool. This makes me so happy.</p>:null}
     </div>
   )
 }
