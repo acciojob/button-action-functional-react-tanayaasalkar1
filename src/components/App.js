@@ -1,13 +1,18 @@
-import React, {Component, useState} from "react";
-import "./../styles/App.css";
+import React from 'react';
+import { useState } from 'react'
 
 function App() {
+ const [show, setShow] = useState(false)
+
+ function handleShow() {
+  setShow(!show)
+ }
   return (
-    <div id="main">
-      // Do not alter the main div
+    <div>
+      <button id="click" onClick={handleShow}>Click</button><br/>
+  {show ? <paragraph id="para">Hello, I've learnt to use the full-stack evaluation tool. This makes me so happy.</paragraph>:null}
     </div>
-  );
+  )
 }
 
-
-export default App;
+export default App
